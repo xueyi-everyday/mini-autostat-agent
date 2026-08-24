@@ -1,0 +1,11 @@
+max_steps: 12
+significance_level: 0.05
+output_dir: outputs
+log_dir: logs
+
+# 模型配置
+model_name: deepseek-chat
+api_base: https://api.deepseek.com
+api_key_env: OPENAI_API_KEY
+temperature: 0
+timeout_seconds: 60

@@ -1,0 +1,28 @@
+{
+  "analysis_type": "group_comparison",
+  "response": "petal_length",
+  "n": 150,
+  "group_stats": {
+    "count": {
+      "Iris-setosa": 50,
+      "Iris-versicolor": 50,
+      "Iris-virginica": 50
+    },
+    "mean": {
+      "Iris-setosa": 1.464,
+      "Iris-versicolor": 4.26,
+      "Iris-virginica": 5.552
+    },
+    "std": {
+      "Iris-setosa": 0.1735,
+      "Iris-versicolor": 0.4699,
+      "Iris-virginica": 0.5519
+    }
+  },
+  "levene_statistic": 19.72005532503458,
+  "levene_p": 2.5892961840828553e-08,
+  "method": "Kruskal-Wallis",
+  "note": "Levene 检验表明方差不齐（p=0.0000），改用非参数 Kruskal-Wallis 检验。",
+  "statistic": 130.41406912893967,
+  "p_value": 4.7967237479455454e-29
+}

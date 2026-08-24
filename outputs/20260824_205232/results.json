@@ -1,0 +1,11 @@
+{
+  "analysis_type": "correlation",
+  "response": "x",
+  "n": 10,
+  "method": "Pearson / Spearman",
+  "pearson_r": 0.9994302797682469,
+  "pearson_p": 4.606039773823811e-13,
+  "spearman_r": 0.9999999999999999,
+  "spearman_p": 6.646897422032013e-64,
+  "note": "同时报告 Pearson（线性相关）与 Spearman（秩相关）。"
+}

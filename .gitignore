@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+outputs/*
+logs/*
+!.gitkeep
+.env
+
+# 保留示例：失败恢复案例
+!outputs/20260824_205232/
+!logs/run_20260824_205229.jsonl
+
+# 保留示例：iris 正常案例
+!outputs/20260824_205706/
+!logs/run_20260824_205703.jsonl
