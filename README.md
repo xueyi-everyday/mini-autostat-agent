@@ -10,7 +10,8 @@
 ## 安装
 
 ```powershell
-cd D:\mini-autostat-agent
+git clone https://github.com/xueyi-everyday/mini-autostat-agent.git
+cd mini-autostat-agent
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
